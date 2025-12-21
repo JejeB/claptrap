@@ -32,3 +32,13 @@ Server run on https://github.com/ggml-org/llama.cpp
 
 # Claptrap speaking device
 https://github.com/OHF-Voice/piper1-gpl
+
+
+# TODO
+* Init LLM reply with python
+* Create small dataSet
+* Fine tune model with data set
+* Dev speaking reply
+* Train model for speaking
+* Dev listening model
+* Optimising with streaming
